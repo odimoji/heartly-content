@@ -1,4 +1,4 @@
-// Episode 11, day 20, "Tuesday". Path: KEEP won episode 10 (the dress stays). Vote: DRIVE (wise) or SEND (tempting: send flowers). Her mum is only ever a voice on the phone.
+// Episode 11, day 20, "Tuesday". Path: RETURN won episode 10 (real comments, 29 Nov: 3 RETURN, 1 KEEP); the dress lines were cut. Vote: DRIVE (wise) or SEND (tempting: send flowers). Her mum is only ever a voice on the phone.
 (function (g) {
   const C = { mine: "i was so busy not thinking about him that i forgot her", reflect: "The running cost you something this time.", askParts: [["What were you ", false], ["too busy to feel?", true]] };
   const HP = { night: true, y: 790, x: 680, w: 540 };
@@ -20,8 +20,6 @@
       { say: "She has been too busy to read it.", key: "busy", sfx: "whoosh", live: true, draw: (ctx, k) => inHand(ctx, OFFICE, notif(false, Math.max(0, k - 0.3) * 1.6), { thumb: [0.4 + 0.5 * Math.min(1, k * 1.6), 0.6], w: 600, y: 960 }) },
       { say: "Her ex's wedding is in twenty days.", key: "ex's twenty", draw: (ctx) => inHand(ctx, OFFICE, screenInvite(true), { thumb: [0.84, 0.78] }) },
       { say: "She said yes.", key: "yes", live: true, draw: (ctx, k, t) => face(ctx, OFFICE, "frozen", { glow: 0, H: 3000, dim: 0.15, ...life(t) }) },
-      { say: "She kept the dress.", key: "kept", sfx: "ding", live: true, draw: (ctx, k) => { soft(ctx, 18, 0.5, () => BED(ctx)); dress(ctx, 520, 960, 1.3 + 0.1 * k); } },
-      { say: "It hangs on the wardrobe door like a witness.", key: "witness", draw: (ctx) => witness(ctx) },
       { say: "She has not had a quiet minute all week,", key: "quiet", live: true, draw: (ctx, k) => inHand(ctx, OFFICE, MONTH, { thumb: [0.8, 0.8 - 0.5 * k], w: 600, y: 940 }) },
       { say: "which was the point.", key: "point", live: true, draw: (ctx, k, t) => face(ctx, OFFICE, "plotting", { glow: 0, H: 3000, dim: 0.15, ...life(t, 1) }) },
       { say: "Then her mum rang.", key: "mum", sfx: "buzz", live: true, draw: (ctx, k) => inHand(ctx, FLAT, call("calling…"), { thumb: [0.8, 0.86], rot: 0.025 * Math.sin(k * 60) }) },
