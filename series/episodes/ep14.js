@@ -1,5 +1,5 @@
 // Episode 14, day 17, "The seating plan". Path: SILENT won episode 13 (she took the job and said nothing). Vote: FIX (wise) or LEAVE (tempting).
-// VOICE NOT RECORDED YET (ElevenLabs credits ran out). Everything else is built: run plan.py for stills now, build.py + render.mjs once audio/ep14.wav exists.
+// Voiced 2 Dec (audio/ep14.wav, Zara: audio/zara6.wav). Posted 2 Dec.
 (function (g) {
   const C = { mine: "i wanted it to go wrong", reflect: "Some of you wants him to have a bad day.", askParts: [["What would that ", false], ["give you?", true]] };
   const HP = { night: true, y: 790, x: 680, w: 540 };
